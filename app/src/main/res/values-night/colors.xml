@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryBlue">#90CAF9</color>
+    <color name="darkBlue">#0D47A1</color>
+    <color name="accentOrange">#FFB74D</color>
+    <color name="darkGray">#E0E0E0</color>
+    <color name="lightGray">#121212</color>
+    <color name="white">#1E1E1E</color>
+
+    <color name="primary">#90CAF9</color>
+    <color name="primaryVariant">#1565C0</color>
+    <color name="secondary">#81D4FA</color>
+    <color name="backgroundLight">#121212</color>
+    <color name="textPrimary">#FFFFFF</color>
+</resources>

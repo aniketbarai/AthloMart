@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Dark Mode. -->
+    <style name="Theme.AthloMart" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navyLight</item>
+        <item name="colorOnPrimary">@color/navyWhite</item>
+
+        <item name="colorSecondary">@color/accentOrange</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/navyPrimary</item>
+        <item name="android:windowBackground">@color/navyPrimary</item>
+
+        <!-- Material 3 attributes for Navy Dark Theme -->
+        <item name="colorSurface">@color/navySecondary</item>
+        <item name="colorOnSurface">@color/navyWhite</item>
+        <item name="colorSurfaceVariant">@color/navyTertiary</item>
+        <item name="colorOnSurfaceVariant">@color/navyWhite</item>
+    </style>
+</resources>

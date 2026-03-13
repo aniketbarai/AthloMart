@@ -1,0 +1,22 @@
+<resources>
+    <color name="primaryBlue">#1F7FBF</color>
+    <color name="darkBlue">#155E8C</color>
+    <color name="accentOrange">#F47C20</color>
+    <color name="darkGray">#333333</color>
+    <color name="lightGray">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Navy Blue Theme Colors -->
+    <color name="navyPrimary">#0D1B2A</color>
+    <color name="navySecondary">#1B263B</color>
+    <color name="navyTertiary">#415A77</color>
+    <color name="navyLight">#778DA9</color>
+    <color name="navyWhite">#E0E1DD</color>
+
+    <color name="primary">#1E88E5</color>
+    <color name="primaryVariant">#1565C0</color>
+    <color name="secondary">#42A5F5</color>
+    <color name="backgroundLight">#F5F7FA</color>
+    <color name="textPrimary">#000000</color>
+</resources>
